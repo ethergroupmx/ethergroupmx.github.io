@@ -1,6 +1,6 @@
 ---
 title: "PHP corrige 15 vulnerabilidades de seguridad, cinco de ellas críticas"
-date: 2026-12-17 00:00:00
+date: 2026-12-17 09:00:00 
 categories: [CIBERSEGURIDAD]
 tags: [php, vulnerabilidades, seguridad, servidores]
 description: "PHP publica actualizaciones de seguridad para corregir 15 vulnerabilidades, cinco de ellas críticas, que podrían permitir ejecución de código, inyección SQL y comprometer servidores web."
